@@ -1,0 +1,37 @@
+{
+  "name": "design_juscash_shadcn",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "docs"
+  ],
+  "scripts": {
+    "build": "npm run build -w @Juscash/design-system-shadcn && npm run build-storybook -w @Juscash/storybook",
+    "build:design-system": "npm run build -w @Juscash/design-system-shadcn",
+    "build:docs": "npm run build-storybook -w @Juscash/storybook",
+    "dev": " node scripts/kill-port-6006.js && npm run storybook -w @Juscash/storybook",
+    "lint": "echo \"no lint configured\"",
+    "test": "echo \"no tests configured\"",
+    "test:docs": "npm run test-storybook -w @Juscash/storybook",
+    "start": "npm run start -w @Juscash/storybook",
+    "version:patch": "node scripts/version.js patch",
+    "version:minor": "node scripts/version.js minor",
+    "version:major": "node scripts/version.js major",
+    "version:publish": "node scripts/version-publish.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "autoprefixer": "^10.4.21",
+    "fdir": "^6.5.0",
+    "is-core-module": "^2.16.1",
+    "postcss": "^8.4.41",
+    "postcss-cli": "^11.0.0",
+    "tailwindcss": "^3.4.17",
+    "tinyglobby": "^0.2.15",
+    "typescript": "^5.6.3"
+  }
+}

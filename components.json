@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "new-york",
+  "rsc": false,
+  "tsx": true,
+  "tailwind": {
+    "config": "packages/design-system/tailwind.config.ts",
+    "css": "packages/design-system/src/theme/global.css",
+    "baseColor": "zinc",
+    "cssVariables": true
+  },
+  "aliases": {
+    "components": "@Juscash/design-system-shadcn/components",
+    "utils": "@Juscash/design-system-shadcn/utils"
+  },
+  "iconLibrary": "lucide"
+}

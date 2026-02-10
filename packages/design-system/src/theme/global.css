@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --neutral-50: #fafafa;
+  --neutral-100: #f5f5f5;
+  --neutral-200: #e5e5e5;
+  --neutral-300: #d4d4d4;
+  --neutral-400: #a3a3a3;
+  --neutral-500: #6d6d6e;
+  --neutral-600: #525252;
+  --neutral-700: #404040;
+  --neutral-800: #262626;
+  --neutral-900: #171717;
+  --brand-primary-50: #aaffbe;
+  --brand-primary-100: #8af3a3;
+  --brand-primary-200: #6add89;
+  --brand-primary-300: #4ac771;
+  --brand-primary-400: #2cbd62;
+  --brand-primary-500: #009c46;
+  --brand-primary-600: #008633;
+  --brand-primary-700: #007122;
+  --brand-primary-800: #005c12;
+  --brand-primary-900: #004706;
+  --brand-secondary-50: #c7ddfa;
+  --brand-secondary-100: #a1c6f7;
+  --brand-secondary-200: #7baff4;
+  --brand-secondary-300: #5698f1;
+  --brand-secondary-400: #3081ee;
+  --brand-secondary-500: #136ce2;
+  --brand-secondary-600: #105abc;
+  --brand-secondary-700: #0d4897;
+  --brand-secondary-800: #093671;
+  --brand-secondary-900: #072854;
+  --feedback-green-50: #c9ffd6;
+  --feedback-green-500: #1e7e34;
+  --feedback-green-900: #065f1b;
+  --feedback-red-50: #fef2ec;
+  --feedback-red-500: #d2190b;
+  --feedback-red-900: #9d231c;
+  --feedback-yellow-50: #fffbe0;
+  --feedback-yellow-500: #867400;
+  --feedback-yellow-900: #675413;
+  --feedback-blue-50: #ecf5fe;
+  --feedback-blue-500: #207ac3;
+  --feedback-blue-900: #1d4f79;
+  --feedback-orange-50: #ffe9d2;
+  --feedback-orange-500: #b15600;
+  --feedback-orange-900: #8b4400;
+  --text-dark: #262626;
+  --text-soft: #6d6d6e;
+  --text-light: #fafafa;
+  --text-disabled: #a3a3a3;
+  --text-link-default: #207ac3;
+  --text-link-hover: #1d4f79;
+  --border-regular: #d4d4d4;
+  --border-disabled: #e5e5e5;
+  --background-white: #fafafa;
+  --background-grey: #f5f5f5;
+  --background-opacities: #17171740;
+  --button-brand-default: #008633;
+  --button-brand-hover-active: #005c12;
+  --button-brand-disabled: #d4d4d4;
+  --button-secondary-default: #0d4897;
+  --button-secondary-hover-active: #093671;
+  --button-secondary-disabled: #d4d4d4;
+  --button-neutral-default: #e5e5e5;
+  --button-neutral-hover-active: #a3a3a3;
+  --button-neutral-disabled: #d4d4d4;
+  --button-destructive-default: #d2190b;
+  --button-destructive-hover-active: #9d231c;
+  --button-destructive-disabled: #d4d4d4;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-7: 28px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-14: 56px;
+  --spacing-16: 64px;
+  --spacing-20: 80px;
+  --spacing-24: 96px;
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-s: 0 1px 2px -1px rgba(0, 0, 0, 0.1),
+    0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  --shadow-m: 0 2px 4px -2px rgba(0, 0, 0, 0.1),
+    0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-l: 0 4px 6px -4px rgba(0, 0, 0, 0.1),
+    0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 8px 10px -6px rgba(0, 0, 0, 0.1),
+    0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  --shadow-focus: 0 0 0 3px var(--neutral-300);
+  --shadow-focus-error: 0 0 0 3px rgba(210, 25, 11, 0.4);
+  --radius-md: 4px;
+  --radius-xl: 8px;
+  --radius-2xl: 12px;
+  --radius-3xl: 16px;
+  --radius-full: 9999px;
+  --background: var(--background-white);
+  --foreground: var(--text-dark);
+  --muted: var(--neutral-100);
+  --muted-foreground: var(--text-soft);
+  --popover: var(--background-white);
+  --popover-foreground: var(--text-dark);
+  --border: var(--border-regular);
+  --input: var(--border-regular);
+  --card: var(--background-white);
+  --card-foreground: var(--text-dark);
+  --primary: var(--brand-primary-500);
+  --primary-foreground: var(--text-light);
+  --secondary: var(--brand-secondary-500);
+  --secondary-foreground: var(--text-light);
+  --accent: var(--neutral-100);
+  --accent-foreground: var(--text-dark);
+  --destructive: var(--feedback-red-500);
+  --destructive-foreground: var(--text-light);
+  --ring: var(--neutral-300);
+  --radius: var(--radius-md);
+  --font-sans: "Inter";
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
